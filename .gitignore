@@ -1,0 +1,30 @@
+# Diretórios locais do Terraform (binários de providers e cache de backend)
+.terraform/
+.terraform.lock.hcl.bak
+
+# Arquivos de state e backups (contêm segredos em texto plano)
+*.tfstate
+*.tfstate.*
+*.backup_pre_migracao
+
+# Planos binários
+tfplan
+*.tfplan
+
+# Variáveis de ambiente e segredos locais
+*.tfvars
+*.tfvars.json
+secrets.tfvars
+secrets.auto.tfvars
+backend-secrets.hcl
+*.secrets.hcl
+
+# Libera apenas arquivos de modelo sem dados reais
+!*.tfvars.example
+!*.hcl.example
+
+# Logs e arquivos temporários do sistema operacional
+crash.log
+crash.*.log
+.DS_Store
+Thumbs.db
